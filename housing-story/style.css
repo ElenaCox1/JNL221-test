@@ -1,0 +1,75 @@
+
+/* Page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #333333
+  line-height: 1.7;
+}
+
+/* Story container */
+article {
+  max-width: 700px;
+  margin: 0 auto;
+  padding 40px;
+  background-color: white;
+}
+
+/* Headline */
+h1 {
+  font-size: 42px;
+  colour: #17365d;
+  line-height: 1.2;
+}
+
+/* Byline */
+.author {
+  font-size: 14px;
+  color: #777777;
+  text-transform: uppercase
+}
+
+/* Paragraphs */
+p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Subheadings */
+h2 {
+  font-size: 28px;
+  color: #17365d;
+  margin-top: 35px;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Image captions */
+figcaption {
+  font-size: 13px;
+  color = #666666;
+  font-style: italic;
+}
+
+/* Article header */
+header {
+  border-bottom: 3px solid #17365d;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+
+
+/* Image container */
+figure {
+  margin: 30px 0;
+  padding: 10pixels;
+}
+
+/* Embedded graphics */
+iframe {
+  max-width: 100%;
+  border: none;
+}
